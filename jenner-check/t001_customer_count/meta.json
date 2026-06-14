@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "927a602fd194c5dc7528394c41caa80a46f0b5f3",
+  "source_commit": "25d576f45d604a0e9c96e85ca17c971aa2c7bd3e",
+  "tier": "real_data",
+  "notes": "Their exact 'select count(GENDER) from customers;' wrapped in PROC SQL ... QUIT. autoexec stands up a 12-row mock 'customers' table (GENDER, CUST_ID) since the original table lives in the course DB. Output: count = 12."
+}

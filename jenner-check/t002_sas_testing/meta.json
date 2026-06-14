@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sas_testing",
+  "source_file": "SAS_Testing.sas",
+  "source_blob_sha": "33e7aa00af09534d1978a665729a63794ee36a1b",
+  "source_commit": "25d576f45d604a0e9c96e85ca17c971aa2c7bd3e",
+  "tier": "real_data",
+  "notes": "The 'simple step' DATA _null_ check from SAS_Testing.sas, kept verbatim. Confirms a DATA step compiles and runs cleanly (0 rows, 0 columns)."
+}
